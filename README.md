@@ -1,4 +1,4 @@
-
+<!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
@@ -6,109 +6,138 @@
 <title>BPS Digital Seva</title>
 
 <style>
-* {
-    box-sizing: border-box;
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f2f7ff;
+ color:#142b50;
 }
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f2f6ff;
-    color: #222;
+header{
+ background:white;
+ padding:22px 15px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:18px;
+ flex-wrap:wrap;
+ text-align:left;
 }
-
-header {
-    background: #0756b5;
-    color: white;
-    text-align: center;
-    padding: 28px 15px;
+.logo{
+ width:95px;height:95px;
+ border:5px solid #0756b5;
+ border-radius:50%;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ color:#0756b5;
+ font-weight:bold;
+ box-shadow:0 3px 10px #0002;
 }
-
-header h1 {
-    margin: 0 0 12px;
+.logo strong{font-size:30px}
+.logo small{font-size:12px}
+.brand h1{margin:0;color:#0756b5;font-size:32px}
+.brand p{margin:7px 0;color:#263b5b}
+nav{
+ background:#06458f;
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ padding:12px;
+ gap:22px;
 }
-
-header p {
-    line-height: 1.7;
+nav a{
+ color:white;
+ text-decoration:none;
+ font-weight:bold;
 }
-
-.hero {
-    text-align: center;
-    padding: 30px 15px;
-    background: white;
+.hero{
+ background:linear-gradient(120deg,#e5f2ff,#fff);
+ text-align:center;
+ padding:45px 15px;
 }
-
-.hero h2 {
-    color: #0756b5;
+.hero h2{font-size:34px;color:#0756b5;margin:0 0 15px}
+.hero p{font-size:18px;line-height:1.7}
+.highlight{
+ display:inline-block;
+ background:#ffdf43;
+ padding:9px 18px;
+ border-radius:30px;
+ font-weight:bold;
 }
-
-section {
-    padding: 25px 15px;
-    max-width: 900px;
-    margin: auto;
+section{max-width:1000px;margin:auto;padding:30px 15px}
+h2.section-title{
+ text-align:center;
+ color:#0756b5;
+ font-size:27px;
+ margin-bottom:24px;
 }
-
-h2 {
-    text-align: center;
-    color: #0756b5;
+.services{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(135px,1fr));
+ gap:14px;
 }
-
-.services {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 12px;
+.service{
+ background:white;
+ border:1px solid #c9e0ff;
+ border-radius:13px;
+ padding:22px 10px;
+ text-align:center;
+ box-shadow:0 3px 10px #0756b510;
 }
-
-.service {
-    background: white;
-    padding: 20px 10px;
-    text-align: center;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px #0001;
-    font-weight: bold;
+.service .symbol{font-size:34px}
+.service h3{font-size:16px;margin:12px 0 0}
+.panel{
+ background:white;
+ padding:22px;
+ border-radius:16px;
+ box-shadow:0 3px 14px #0756b51a;
+ border:1px solid #c9e0ff;
 }
-
-form {
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px #0001;
+input,select,textarea{
+ width:100%;
+ padding:13px;
+ margin:8px 0 16px;
+ border:1px solid #b9cce4;
+ border-radius:8px;
+ font-size:16px;
 }
-
-input, select, textarea {
-    width: 100%;
-    padding: 13px;
-    margin: 9px 0 16px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 16px;
+label{font-weight:bold}
+button,.whatsapp{
+ display:block;
+ width:100%;
+ padding:14px;
+ border:0;
+ border-radius:30px;
+ background:#08a84a;
+ color:white;
+ font-size:17px;
+ font-weight:bold;
+ text-align:center;
+ text-decoration:none;
+ cursor:pointer;
 }
-
-button, .contact {
-    display: block;
-    width: 100%;
-    background: #128c45;
-    color: white;
-    padding: 14px;
-    border: none;
-    border-radius: 7px;
-    font-size: 17px;
-    text-align: center;
-    text-decoration: none;
-    cursor: pointer;
+.contact{text-align:center}
+.contact p{line-height:1.8}
+.benefits{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+ gap:12px;
+ text-align:center;
 }
-
-.contact {
-    max-width: 300px;
-    margin: 15px auto;
+.benefits div{
+ background:#e2f0ff;
+ border-radius:10px;
+ padding:18px 8px;
+ font-weight:bold;
 }
-
-footer {
-    background: #0756b5;
-    color: white;
-    text-align: center;
-    padding: 20px 10px;
-    line-height: 1.7;
+footer{
+ background:#06458f;
+ color:white;
+ text-align:center;
+ padding:22px 12px;
+ line-height:1.8;
 }
 </style>
 </head>
@@ -116,104 +145,119 @@ footer {
 <body>
 
 <header>
-    <h1>BPS Digital Seva</h1>
-    <p>संचालक: Bhanu Pratap Singh</p>
-    <p>
-    आपकी सेवा, हमारा संकल्प। आपकी मुस्कान, हमारी खुशी।<br>
-    आपके हर डिजिटल काम में, हम हमेशा आपकी सेवा में तत्पर हैं।<br>
-    आपका विश्वास, हमारी पहचान।
-    </p>
+ <div class="logo">
+  <strong>BPS</strong>
+  <small>Digital Seva</small>
+ </div>
+ <div class="brand">
+  <h1>BPS Digital Seva</h1>
+  <p>संचालक: Bhanu Pratap Singh</p>
+  <p>आपकी सेवा, हमारा संकल्प। आपकी मुस्कान, हमारी खुशी।</p>
+ </div>
 </header>
 
-<div class="hero">
-    <h2>आपका स्वागत है!</h2>
-    <p>अब अपने गाँव में ही पाएं डिजिटल सेवाओं की सुविधा।</p>
-    <p>आपका समय बचाना ही हमारा उद्देश्य है।</p>
+<nav>
+ <a href="#home">होम</a>
+ <a href="#services">हमारी सेवाएँ</a>
+ <a href="#apply">आवेदन करें</a>
+ <a href="#contact">संपर्क करें</a>
+</nav>
+
+<div class="hero" id="home">
+ <h2>आपका स्वागत है!</h2>
+ <p>अब अपने गाँव में ही पाएं डिजिटल सेवाओं की सुविधा।</p>
+ <p class="highlight">आपका समय बचाना ही हमारा उद्देश्य है!</p>
 </div>
 
-<section>
-    <h2>हमारी सेवाएँ</h2>
+<section id="services">
+ <h2 class="section-title">हमारी सेवाएँ</h2>
+ <div class="services">
+  <div class="service"><div class="symbol">📝</div><h3>ऑनलाइन फॉर्म</h3></div>
+  <div class="service"><div class="symbol">🏛️</div><h3>सरकारी योजना की जानकारी</h3></div>
+  <div class="service"><div class="symbol">📄</div><h3>रिज्यूमे बनाना</h3></div>
+  <div class="service"><div class="symbol">🖼️</div><h3>फोटो एडिटिंग</h3></div>
+  <div class="service"><div class="symbol">💍</div><h3>शादी कार्ड डिजाइन</h3></div>
+  <div class="service"><div class="symbol">🎨</div><h3>बैनर और पोस्टर डिजाइन</h3></div>
+  <div class="service"><div class="symbol">💻</div><h3>अन्य ऑनलाइन काम</h3></div>
+ </div>
+</section>
 
-    <div class="services">
-        <div class="service">ऑनलाइन फॉर्म</div>
-        <div class="service">सरकारी योजना की जानकारी</div>
-        <div class="service">रिज्यूमे बनाना</div>
-        <div class="service">फोटो एडिटिंग</div>
-        <div class="service">शादी कार्ड डिजाइन</div>
-        <div class="service">बैनर और पोस्टर डिजाइन</div>
-        <div class="service">अन्य ऑनलाइन काम</div>
-    </div>
+<section id="apply">
+ <h2 class="section-title">अपना आवेदन भेजें</h2>
+ <div class="panel">
+  <form onsubmit="sendWhatsApp(event)">
+   <label>आपका नाम</label>
+   <input id="name" type="text" placeholder="अपना नाम लिखें" required>
+
+   <label>मोबाइल नंबर</label>
+   <input id="mobile" type="tel" placeholder="10 अंकों का मोबाइल नंबर"
+   pattern="[0-9]{10}" maxlength="10" required>
+
+   <label>कौन-सी सेवा चाहिए?</label>
+   <select id="service" required>
+    <option value="">सेवा चुनें</option>
+    <option>ऑनलाइन फॉर्म</option>
+    <option>सरकारी योजना की जानकारी</option>
+    <option>रिज्यूमे बनाना</option>
+    <option>फोटो एडिटिंग</option>
+    <option>शादी कार्ड डिजाइन</option>
+    <option>बैनर और पोस्टर डिजाइन</option>
+    <option>अन्य ऑनलाइन काम</option>
+   </select>
+
+   <label>काम की जानकारी</label>
+   <textarea id="message" rows="4" placeholder="अपने काम की जानकारी लिखें"></textarea>
+
+   <button type="submit">WhatsApp पर आवेदन भेजें</button>
+  </form>
+ </div>
+</section>
+
+<section id="contact">
+ <h2 class="section-title">हमसे संपर्क करें</h2>
+ <div class="panel contact">
+  <p>अपनी सेवा के लिए WhatsApp पर संपर्क करें।</p>
+  <a class="whatsapp" href="https://wa.me/919098840329" target="_blank">
+   WhatsApp पर संपर्क करें
+  </a>
+ </div>
 </section>
 
 <section>
-    <h2>अपना आवेदन भेजें</h2>
-
-    <form onsubmit="sendWhatsApp(event)">
-        <label>आपका नाम</label>
-        <input type="text" id="name" placeholder="अपना नाम लिखें" required>
-
-        <label>मोबाइल नंबर</label>
-        <input type="tel" id="mobile" placeholder="मोबाइल नंबर लिखें"
-        pattern="[0-9]{10}" maxlength="10" required>
-
-        <label>कौन-सी सेवा चाहिए?</label>
-        <select id="service" required>
-            <option value="">सेवा चुनें</option>
-            <option>ऑनलाइन फॉर्म</option>
-            <option>सरकारी योजना की जानकारी</option>
-            <option>रिज्यूमे बनाना</option>
-            <option>फोटो एडिटिंग</option>
-            <option>शादी कार्ड डिजाइन</option>
-            <option>बैनर और पोस्टर डिजाइन</option>
-            <option>अन्य ऑनलाइन काम</option>
-        </select>
-
-        <label>काम की जानकारी</label>
-        <textarea id="message" rows="4"
-        placeholder="अपने काम की जानकारी लिखें"></textarea>
-
-        <button type="submit">WhatsApp पर आवेदन भेजें</button>
-    </form>
-</section>
-
-<section>
-    <h2>हमसे संपर्क करें</h2>
-    <p style="text-align:center">
-        अपनी सेवा के लिए WhatsApp पर संपर्क करें।
-    </p>
-    <a class="contact"
-    href="https://wa.me/919098840329"
-    target="_blank">WhatsApp पर संपर्क करें</a>
+ <h2 class="section-title">हमारी विशेषताएँ</h2>
+ <div class="benefits">
+  <div>🛡️ भरोसेमंद सेवा</div>
+  <div>⚡ आसान प्रक्रिया</div>
+  <div>🤝 आपका साथ</div>
+  <div>😊 ग्राहक संतुष्टि</div>
+ </div>
 </section>
 
 <footer>
-    <p>BPS Digital Seva</p>
-    <p>आपका विश्वास, हमारी पहचान।</p>
-    <p>© 2026 BPS Digital Seva</p>
+ <strong>BPS Digital Seva</strong><br>
+ आपका विश्वास, हमारी पहचान।<br>
+ © 2026 BPS Digital Seva
 </footer>
 
 <script>
-function sendWhatsApp(event) {
-    event.preventDefault();
+function sendWhatsApp(event){
+ event.preventDefault();
 
-    let name = document.getElementById("name").value;
-    let mobile = document.getElementById("mobile").value;
-    let service = document.getElementById("service").value;
-    let message = document.getElementById("message").value;
+ let name=document.getElementById("name").value;
+ let mobile=document.getElementById("mobile").value;
+ let service=document.getElementById("service").value;
+ let message=document.getElementById("message").value;
 
-    let text =
-        "BPS Digital Seva Application\n\n" +
-        "Name: " + name + "\n" +
-        "Mobile: " + mobile + "\n" +
-        "Service: " + service + "\n" +
-        "Details: " + message;
+ let text="BPS Digital Seva Application\n\n"+
+ "Name: "+name+"\n"+
+ "Mobile: "+mobile+"\n"+
+ "Service: "+service+"\n"+
+ "Details: "+message;
 
-    let number = "919098840329";
+ let number="919098840329";
+ let url="https://wa.me/"+number+"?text="+encodeURIComponent(text);
 
-    let url = "https://wa.me/" + number +
-        "?text=" + encodeURIComponent(text);
-
-    window.location.href = url;
+ window.location.href=url;
 }
 </script>
 
