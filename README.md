@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="hi">
-<head>
+<head> <meta name="google-site-verification" content="-NpcaaaQo1RIvbw4CDQVH4ekek6qzvdCsrcigkoK4w0" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BPS Digital Seva</title>
