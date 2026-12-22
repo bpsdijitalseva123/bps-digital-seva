@@ -5,72 +5,138 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="-NpcaaaQo1RIvbw4CDQVH4ekek6qzvdCsrcigkoK4w0">
-<title>BPS Digital Seva</title>
+<title>BPS Digital Seva | आपकी डिजिटल सेवा</title>
+<meta name="description" content="BPS Digital Seva - PAN आवेदन सहायता, सरकारी फॉर्म, ऑनलाइन सेवाएँ, फोटो और वीडियो एडिटिंग तथा डिजिटल डिजाइनिंग।">
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f2f7ff;color:#142b50}
-header{background:white;padding:22px 15px;display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;text-align:left}
-.logo{width:95px;height:95px;border:5px solid #0756b5;border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#0756b5;font-weight:bold}
-.logo strong{font-size:30px}.logo small{font-size:12px}
-.brand h1{margin:0;color:#0756b5;font-size:32px}
-.brand p{margin:7px 0;color:#263b5b}
-nav{background:#06458f;display:flex;justify-content:center;flex-wrap:wrap;padding:12px;gap:22px}
-nav a{color:white;text-decoration:none;font-weight:bold}
-.hero{background:linear-gradient(120deg,#e5f2ff,#fff);text-align:center;padding:45px 15px}
-.hero h2{font-size:34px;color:#0756b5;margin:0 0 15px}
-.hero p{font-size:18px;line-height:1.7}
-.highlight{display:inline-block;background:#ffdf43;padding:9px 18px;border-radius:30px;font-weight:bold}
-section{max-width:1000px;margin:auto;padding:30px 15px}
-h2.section-title{text-align:center;color:#0756b5;font-size:27px;margin-bottom:24px}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:14px}
-.service{background:white;border:1px solid #c9e0ff;border-radius:13px;padding:22px 10px;text-align:center}
-.service .symbol{font-size:34px}
-.service h3{font-size:16px;margin:12px 0 0}
-.panel{background:white;padding:22px;border-radius:16px;border:1px solid #c9e0ff}
-input,select,textarea{width:100%;padding:13px;margin:8px 0 16px;border:1px solid #b9cce4;border-radius:8px;font-size:16px}
-label{font-weight:bold}
-button,.whatsapp{display:block;width:100%;padding:14px;border:0;border-radius:30px;background:#08a84a;color:white;font-size:17px;font-weight:bold;text-align:center;text-decoration:none;cursor:pointer}
-.contact{text-align:center}
-.contact p{line-height:1.8}
-.benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;text-align:center}
-.benefits div{background:#e2f0ff;border-radius:10px;padding:18px 8px;font-weight:bold}
-footer{background:#06458f;color:white;text-align:center;padding:22px 12px;line-height:1.8}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f8ff;color:#172b4d}
+header{background:#fff;padding:15px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px;box-shadow:0 2px 12px #102b5010}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:58px;height:58px;border-radius:15px;background:linear-gradient(135deg,#0756b5,#09a5d8);color:white;display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:bold}
+.brand h1{font-size:22px;margin:0;color:#0756b5}
+.brand p{margin:5px 0 0;font-size:12px;color:#60718c}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#18385f;text-decoration:none;font-size:14px;font-weight:bold}
+nav a:hover{color:#087bd1}
+.hero{background:linear-gradient(120deg,#073b83,#087bc5);color:white;padding:75px 18px;text-align:center}
+.hero .tag{background:#ffffff20;border:1px solid #ffffff55;padding:8px 15px;border-radius:30px;display:inline-block;font-size:13px}
+.hero h2{font-size:38px;margin:22px 0 12px}
+.hero p{font-size:17px;line-height:1.8;max-width:650px;margin:0 auto 24px;color:#e5f3ff}
+.btn{display:inline-block;padding:13px 23px;border-radius:9px;background:#13b86b;color:white;text-decoration:none;font-weight:bold;border:0;cursor:pointer;font-size:15px}
+.btn:hover{opacity:.9}
+.btn.blue{background:#0756b5}
+section{max-width:1100px;margin:auto;padding:55px 18px}
+.section-title{text-align:center;margin:0 0 10px;color:#0756b5;font-size:28px}
+.subtitle{text-align:center;color:#65758c;margin:0 auto 30px;line-height:1.7}
+.category-title{font-size:20px;color:#183d70;margin:30px 0 15px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.service{background:white;padding:20px;border:1px solid #e0eaf7;border-radius:14px;box-shadow:0 5px 18px #173c6810}
+.service .symbol{font-size:29px}
+.service h3{font-size:16px;margin:12px 0 8px;color:#173c68}
+.service p{font-size:13px;line-height:1.6;color:#66758b;margin:0}
+.status{display:inline-block;font-size:11px;background:#e5f7ed;color:#147443;padding:5px 9px;border-radius:20px;margin-top:12px;font-weight:bold}
+.status.wait{background:#fff3d9;color:#8b5c08}
+.notice{background:#fff8e8;border:1px solid #f2dda9;padding:18px;border-radius:12px;margin-top:25px;font-size:13px;line-height:1.8;color:#684d19}
+.panel{background:white;padding:25px;border:1px solid #e0eaf7;border-radius:16px;box-shadow:0 5px 20px #173c6810;max-width:680px;margin:auto}
+label{display:block;font-weight:bold;font-size:14px;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #ccd8e8;border-radius:9px;font-size:15px;background:#fff}
+button{width:100%;margin-top:18px}
+.contact{text-align:center;background:#eaf3ff;border-radius:16px;padding:30px}
+.contact p{line-height:1.8;color:#526782}
+footer{background:#092f65;color:white;text-align:center;padding:30px 15px;line-height:1.9;font-size:13px}
+footer strong{font-size:19px}
+@media(max-width:700px){
+header{flex-direction:column;align-items:flex-start;padding:14px 18px}
+nav{gap:14px}
+nav a{font-size:13px}
+.hero{padding:55px 17px}
+.hero h2{font-size:29px}
+.hero p{font-size:15px}
+section{padding:40px 15px}
+.section-title{font-size:24px}
+}
 </style>
 </head>
 <body>
+
 <header>
-<div class="logo"><strong>BPS</strong><small>Digital Seva</small></div>
 <div class="brand">
+<div class="logo">BPS</div>
+<div>
 <h1>BPS Digital Seva</h1>
-<p>संचालक: Bhanu Pratap Singh</p>
-<p>आपकी सेवा, हमारा संकल्प। आपकी मुस्कान, हमारी खुशी।</p>
+<p>आपकी सेवा, हमारा संकल्प</p>
 </div>
-</header>
+</div>
 <nav>
 <a href="#home">होम</a>
-<a href="#services">हमारी सेवाएँ</a>
-<a href="#apply">आवेदन करें</a>
-<a href="#contact">संपर्क करें</a>
+<a href="#services">सेवाएँ</a>
+<a href="#apply">आवेदन</a>
+<a href="#contact">संपर्क</a>
 </nav>
+</header>
+
 <div class="hero" id="home">
-<h2>आपका स्वागत है!</h2>
-<p>अब अपने गाँव में ही पाएं डिजिटल सेवाओं की सुविधा।</p>
-<p class="highlight">आपका समय बचाना ही हमारा उद्देश्य है!</p>
+<span class="tag">आपकी अपनी डिजिटल सेवा</span>
+<h2>डिजिटल सेवाएँ, अब आपके गाँव में!</h2>
+<p>ऑनलाइन आवेदन में सहायता से लेकर फोटो एडिटिंग, डिजाइनिंग और अन्य डिजिटल कार्यों तक — आपका समय बचाना ही हमारा उद्देश्य है।</p>
+<a class="btn" href="#services">हमारी सेवाएँ देखें</a>
+<a class="btn blue" href="#apply">अभी आवेदन करें</a>
 </div>
+
 <section id="services">
 <h2 class="section-title">हमारी सेवाएँ</h2>
+<p class="subtitle">आपकी जरूरत के अनुसार डिजिटल सहायता और ऑनलाइन सेवाएँ।</p>
+
+<h3 class="category-title">🪪 PAN Card सेवाएँ</h3>
 <div class="services">
-<div class="service"><div class="symbol">📝</div><h3>ऑनलाइन फॉर्म</h3></div>
-<div class="service"><div class="symbol">🏛️</div><h3>सरकारी योजना की जानकारी</h3></div>
-<div class="service"><div class="symbol">📄</div><h3>रिज्यूमे बनाना</h3></div>
-<div class="service"><div class="symbol">🖼️</div><h3>फोटो एडिटिंग</h3></div>
-<div class="service"><div class="symbol">💍</div><h3>शादी कार्ड डिजाइन</h3></div>
-<div class="service"><div class="symbol">🎨</div><h3>बैनर और पोस्टर डिजाइन</h3></div>
-<div class="service"><div class="symbol">💻</div><h3>अन्य ऑनलाइन काम</h3></div>
+<div class="service"><div class="symbol">🪪</div><h3>नया PAN आवेदन</h3><p>आधिकारिक पोर्टल पर आवेदन करने में सहायता।</p><span class="status">आवेदन सहायता</span></div>
+<div class="service"><div class="symbol">📝</div><h3>PAN Correction</h3><p>PAN विवरण सुधारने के आवेदन में सहायता।</p><span class="status">आवेदन सहायता</span></div>
+<div class="service"><div class="symbol">📄</div><h3>PAN Reprint</h3><p>PAN कार्ड दोबारा प्राप्त करने के आवेदन में सहायता।</p><span class="status">आवेदन सहायता</span></div>
+<div class="service"><div class="symbol">📥</div><h3>e-PAN डाउनलोड</h3><p>उपलब्ध e-PAN डाउनलोड करने में सहायता।</p><span class="status">सहायता उपलब्ध</span></div>
+</div>
+
+<h3 class="category-title">🏛️ सरकारी और ऑनलाइन आवेदन</h3>
+<div class="services">
+<div class="service"><div class="symbol">💼</div><h3>नौकरी के फॉर्म</h3><p>सरकारी और निजी नौकरी के आवेदन में सहायता।</p><span class="status">आवेदन सहायता</span></div>
+<div class="service"><div class="symbol">🎓</div><h3>छात्रवृत्ति फॉर्म</h3><p>छात्रवृत्ति आवेदन प्रक्रिया में सहायता।</p><span class="status">आवेदन सहायता</span></div>
+<div class="service"><div class="symbol">📚</div><h3>परीक्षा और एडमिशन</h3><p>परीक्षा और कॉलेज प्रवेश फॉर्म में सहायता।</p><span class="status">आवेदन सहायता</span></div>
+<div class="service"><div class="symbol">🛂</div><h3>Passport आवेदन</h3><p>आधिकारिक पोर्टल पर आवेदन प्रक्रिया में सहायता।</p><span class="status">आवेदन सहायता</span></div>
+<div class="service"><div class="symbol">🌾</div><h3>PM-Kisan जानकारी</h3><p>योजना और आवेदन प्रक्रिया की जानकारी।</p><span class="status">जानकारी और सहायता</span></div>
+<div class="service"><div class="symbol">👴</div><h3>पेंशन आवेदन</h3><p>पात्रता और आधिकारिक आवेदन प्रक्रिया की जानकारी।</p><span class="status">जानकारी और सहायता</span></div>
+<div class="service"><div class="symbol">🏠</div><h3>सरकारी प्रमाणपत्र</h3><p>जाति, आय और निवास प्रमाणपत्र के आवेदन की जानकारी।</p><span class="status">पोर्टल अनुसार सहायता</span></div>
+<div class="service"><div class="symbol">🔎</div><h3>आवेदन Status</h3><p>आवेदन की स्थिति देखने में सहायता।</p><span class="status">सहायता उपलब्ध</span></div>
+</div>
+
+<h3 class="category-title">💳 बिल भुगतान और बुकिंग</h3>
+<div class="services">
+<div class="service"><div class="symbol">📱</div><h3>मोबाइल और DTH रिचार्ज</h3><p>अधिकृत रिचार्ज माध्यम उपलब्ध होने पर।</p><span class="status wait">अधिकृत माध्यम मिलने पर</span></div>
+<div class="service"><div class="symbol">💡</div><h3>बिजली बिल भुगतान</h3><p>अधिकृत भुगतान माध्यम उपलब्ध होने पर।</p><span class="status wait">अधिकृत माध्यम मिलने पर</span></div>
+<div class="service"><div class="symbol">🚌</div><h3>बस टिकट बुकिंग</h3><p>अधिकृत बुकिंग प्लेटफॉर्म के माध्यम से।</p><span class="status wait">बुकिंग माध्यम मिलने पर</span></div>
+<div class="service"><div class="symbol">✈️</div><h3>अन्य टिकट बुकिंग</h3><p>लागू नियमों और अधिकृत प्लेटफॉर्म के अनुसार।</p><span class="status wait">बुकिंग माध्यम मिलने पर</span></div>
+</div>
+
+<h3 class="category-title">🎨 डिजाइनिंग और डिजिटल कार्य</h3>
+<div class="services">
+<div class="service"><div class="symbol">📄</div><h3>Resume और Biodata</h3><p>नौकरी के लिए आकर्षक रिज्यूमे बनाना।</p><span class="status">उपलब्ध</span></div>
+<div class="service"><div class="symbol">🖼️</div><h3>फोटो एडिटिंग</h3><p>फोटो सुधारना और आवश्यक साइज में तैयार करना।</p><span class="status">उपलब्ध</span></div>
+<div class="service"><div class="symbol">📑</div><h3>PDF और टाइपिंग</h3><p>PDF बनाना, जोड़ना और हिंदी-अंग्रेजी टाइपिंग।</p><span class="status">उपलब्ध</span></div>
+<div class="service"><div class="symbol">💍</div><h3>शादी कार्ड डिजाइन</h3><p>शादी और अन्य कार्यक्रमों के निमंत्रण कार्ड।</p><span class="status">उपलब्ध</span></div>
+<div class="service"><div class="symbol">🎨</div><h3>बैनर और पोस्टर</h3><p>दुकान, कार्यक्रम और प्रचार के डिजाइन।</p><span class="status">उपलब्ध</span></div>
+<div class="service"><div class="symbol">▶️</div><h3>YouTube Thumbnail</h3><p>YouTube वीडियो के लिए आकर्षक थंबनेल।</p><span class="status">उपलब्ध</span></div>
+<div class="service"><div class="symbol">🎬</div><h3>वीडियो और Reels Editing</h3><p>Instagram Reels और YouTube Shorts एडिटिंग।</p><span class="status">उपलब्ध</span></div>
+<div class="service"><div class="symbol">🏪</div><h3>दुकान प्रचार डिजाइन</h3><p>दुकान के लिए लोगो और सोशल मीडिया पोस्ट।</p><span class="status">उपलब्ध</span></div>
+</div>
+
+<div class="notice">
+<strong>महत्वपूर्ण सूचना:</strong><br>
+BPS Digital Seva एक स्वतंत्र डिजिटल सहायता सेवा है, सरकारी CSC केंद्र नहीं। हम आवेदन प्रक्रिया में सहायता करते हैं; आवेदन की स्वीकृति संबंधित सरकारी विभाग पर निर्भर करती है। Aadhaar, बैंकिंग, AEPS, बीमा और अन्य अधिकृत सेवाएँ आवश्यक अनुमति मिलने पर ही उपलब्ध होंगी। सरकारी शुल्क और अन्य भुगतान अलग हो सकते हैं।
 </div>
 </section>
+
 <section id="apply">
-<h2 class="section-title">अपना आवेदन भेजें</h2>
+<h2 class="section-title">सेवा के लिए आवेदन करें</h2>
+<p class="subtitle">अपनी जानकारी भरें। आपका अनुरोध WhatsApp पर भेजा जाएगा।</p>
 <div class="panel">
 <form onsubmit="sendWhatsApp(event)">
 <label>आपका नाम</label>
@@ -80,51 +146,63 @@ footer{background:#06458f;color:white;text-align:center;padding:22px 12px;line-h
 <label>कौन-सी सेवा चाहिए?</label>
 <select id="service" required>
 <option value="">सेवा चुनें</option>
-<option>ऑनलाइन फॉर्म</option>
-<option>सरकारी योजना की जानकारी</option>
-<option>रिज्यूमे बनाना</option>
+<option>PAN आवेदन सहायता</option>
+<option>PAN Correction सहायता</option>
+<option>PAN Reprint सहायता</option>
+<option>e-PAN डाउनलोड सहायता</option>
+<option>नौकरी का फॉर्म</option>
+<option>छात्रवृत्ति आवेदन सहायता</option>
+<option>परीक्षा और एडमिशन फॉर्म</option>
+<option>Passport आवेदन सहायता</option>
+<option>PM-Kisan जानकारी</option>
+<option>पेंशन आवेदन सहायता</option>
+<option>सरकारी प्रमाणपत्र आवेदन जानकारी</option>
+<option>आवेदन Status</option>
+<option>मोबाइल और DTH रिचार्ज</option>
+<option>बिजली बिल भुगतान</option>
+<option>बस टिकट बुकिंग</option>
+<option>Resume और Biodata</option>
 <option>फोटो एडिटिंग</option>
+<option>PDF और टाइपिंग</option>
 <option>शादी कार्ड डिजाइन</option>
-<option>बैनर और पोस्टर डिजाइन</option>
-<option>अन्य ऑनलाइन काम</option>
+<option>बैनर और पोस्टर</option>
+<option>YouTube Thumbnail</option>
+<option>वीडियो और Reels Editing</option>
+<option>अन्य काम</option>
 </select>
 <label>काम की जानकारी</label>
 <textarea id="message" rows="4" placeholder="अपने काम की जानकारी लिखें"></textarea>
-<button type="submit">WhatsApp पर आवेदन भेजें</button>
+<button class="btn" type="submit">WhatsApp पर आवेदन भेजें</button>
 </form>
 </div>
 </section>
+
 <section id="contact">
 <h2 class="section-title">हमसे संपर्क करें</h2>
-<div class="panel contact">
-<p>अपनी सेवा के लिए WhatsApp पर संपर्क करें।</p>
-<a class="whatsapp" href="https://wa.me/919098840329" target="_blank">WhatsApp पर संपर्क करें</a>
+<div class="contact">
+<p><strong>BPS Digital Seva</strong><br>संचालक: Bhanu Pratap Singh<br>अपनी जरूरत की डिजिटल सेवा के लिए WhatsApp पर संपर्क करें।</p>
+<a class="btn" href="https://wa.me/919098840329" target="_blank" rel="noopener">WhatsApp पर संपर्क करें</a>
 </div>
 </section>
-<section>
-<h2 class="section-title">हमारी विशेषताएँ</h2>
-<div class="benefits">
-<div>🛡️ भरोसेमंद सेवा</div>
-<div>⚡ आसान प्रक्रिया</div>
-<div>🤝 आपका साथ</div>
-<div>😊 ग्राहक संतुष्टि</div>
-</div>
-</section>
+
 <footer>
 <strong>BPS Digital Seva</strong><br>
 आपका विश्वास, हमारी पहचान।<br>
+आपकी सेवा, हमारा संकल्प।<br>
 © 2026 BPS Digital Seva
 </footer>
+
+  
 <script>
 function sendWhatsApp(event){
 event.preventDefault();
-let name=document.getElementById("name").value;
-let mobile=document.getElementById("mobile").value;
-let service=document.getElementById("service").value;
-let message=document.getElementById("message").value;
-let text="BPS Digital Seva Application\n\n"+"Name: "+name+"\n"+"Mobile: "+mobile+"\n"+"Service: "+service+"\n"+"Details: "+message;
-let number="919098840329";
-window.location.href="https://wa.me/"+number+"?text="+encodeURIComponent(text);
+const name=document.getElementById("name").value.trim();
+const mobile=document.getElementById("mobile").value.trim();
+const service=document.getElementById("service").value;
+const message=document.getElementById("message").value.trim();
+const text="BPS Digital Seva Application\n\nनाम: "+name+"\nमोबाइल: "+mobile+"\nसेवा: "+service+"\nकाम की जानकारी: "+message;
+const number="919098840329";
+window.open("https://wa.me/"+number+"?text="+encodeURIComponent(text),"_blank");
 }
 </script>
 </body>
